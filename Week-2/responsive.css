@@ -1,0 +1,47 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+h1 {
+  text-align: center;
+  font-size: 3rem;
+  font-family: "Courier New", Courier, monospace;
+  color: #2c3e50;
+  font-weight: 700;
+  margin: 40px 0 30px;
+}
+
+.main {
+  display: flex;
+  justify-content: space-evenly;
+  margin: 10px;
+  padding: 10px;
+}
+
+.left,
+.right {
+  width: 50%;
+  margin: 50px;
+}
+
+img {
+  width: 40vw;
+}
+
+p {
+  font-weight: 1em;
+  text-align: justify;
+}
+
+@media (max-width: 768px) {
+  .main {
+    flex-direction: column;
+  }
+}
+@media (max-width: 480px) {
+  h1 {
+    font-size: 2rem;
+  }
+}

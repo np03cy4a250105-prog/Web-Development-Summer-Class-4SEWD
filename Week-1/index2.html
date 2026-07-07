@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a href="index2.html">Home</a> | <a href="about.html">About Us</a> |
+        <a href="privacy.html">Privacy Policy</a>
+      </nav>
+    </header>
+
+    <main>
+      <h1>Understanding HTML Links</h1>
+
+      <p>
+        Hyperlinks are the backbone of the web. They allow users to navigate
+        between pages seamlessly. Below, we explore the two main types of links:
+        Absolute and Relative.
+      </p>
+
+      <div>
+        <h2>1. Absolute Linking</h2>
+        <p>
+          Absolute links point to a specific, full URL on the internet. They
+          must include the protocol (like https://) and the domain name. These
+          are typically used to link to external websites.
+        </p>
+        <p>
+          Example: Learn more about web development by visiting the
+          <a
+            href="https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Wikipedia page for HTTP</a
+          >.
+        </p>
+      </div>
+
+      <div>
+        <h2>2. Relative Linking</h2>
+        <p>
+          Relative links point to a file relative to the current file's location
+          on the same server. They do not include the protocol or domain name.
+          These are ideal for linking pages within your own website because if
+          you change your domain name, the links won't break.
+        </p>
+        <ul>
+          <li>
+            <a href="about.html">Read our About Us page to meet the team.</a>
+          </li>
+          <li>
+            <a href="privacy.html"
+              >Check out our Privacy Policy to see how we handle data.</a
+            >
+          </li>
+        </ul>
+      </div>
+    </main>
+
+    <footer>
+      <p>
+        Contact Us: <a href="mailto:info@example.com">info@example.com</a> |
+        <a href="tel:980000000">980000000</a>
+      </p>
+    </footer>
+  </body>
+</html>
